@@ -1,3 +1,9 @@
+## myexit
+
+기능상의 변경 없이 이름만 변경했다.
+
+![my exit img](https://github.com/vivi9814/my_shell/blob/master/wiki_image/myexit.png?raw=true)
+
 ## exit
 
 ![exit image](https://github.com/vivi9814/my_shell/blob/master/wiki_image/exit(2).png?raw=true)
