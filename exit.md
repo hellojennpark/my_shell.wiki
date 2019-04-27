@@ -1,6 +1,6 @@
 ## exit
 
-![exit image](https://github.com/vivi9814/my_shell/blob/master/wiki_image/exit%EA%B5%AC%ED%98%84.png?raw=true)
+![exit image](https://github.com/vivi9814/my_shell/blob/master/wiki_image/exit(2).png?raw=true)
 
 <사용한 코드>
 `		if (strcmp(args[0], "exit") == 0) {
