@@ -8,3 +8,4 @@
 ### 구현한 쉘 기능
 - [exit](https://github.com/vivi9814/my_shell/wiki/exit)
 - [cd](https://github.com/vivi9814/my_shell/wiki/cd)
+- [background checking] (https://github.com/vivi9814/my_shell/wiki/background-checking)
