@@ -1,3 +1,10 @@
+### mycd 로 명령어 수정
+기능이나 코드의 수정은 없다.
+기존의 cd와 구분을 하기 위해 이름을 mycd로 수정했다.
+![mycd img](https://github.com/vivi9814/my_shell/blob/master/wiki_image/mycd.png?raw=true)
+
+
+
 ### cd
 
 ![cd 실행이미지](https://github.com/vivi9814/my_shell/blob/master/wiki_image/cd%EA%B5%AC%ED%98%84(2).png?raw=true)
