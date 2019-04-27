@@ -6,3 +6,4 @@
 - [쉘의 기본 개념](https://github.com/vivi9814/my_shell/wiki/%EC%89%98%EC%9D%98-%EA%B8%B0%EB%B3%B8-%EA%B0%9C%EB%85%90)
 ### 진행 과정
 ### 구현한 쉘 기능
+- [exit](https://github.com/vivi9814/my_shell/wiki/exit)
