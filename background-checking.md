@@ -20,6 +20,8 @@ background가 어떻게 사용되는지는 아래의 코드로 확인 할 수 �
 					waitpid(pid, &status, 0);
 					printf("\n(child process complte)\n");
 				}`
+
+
 `				else if(background) {
 					//부모 프로세스를 바로 종료시킨다.
 					printf("(background process)\n\n");
