@@ -14,6 +14,7 @@ week4에서 구현을 해야 했던 기능은 다음과 같다.
 ![쉘 실행 화면 예시 1](https://github.com/vivi9814/my_shell/blob/master/wiki_image/my_shell.png?raw=true)
 [그림1]
 
+이외 추가한 기능에 대한 자세한 설명은 기능 별 위키 상세 페이지를 참고하길 바란다.
 
 
 
