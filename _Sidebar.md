@@ -1,6 +1,7 @@
+# [My Own Linux Shell in C](https://github.com/vivi9814/my_shell/wiki/My-Own-Linux-Shell-in-C)
 ### 과제 소개
 - [INTRO](https://github.com/vivi9814/my_shell/wiki/Intro)
-- [My Own Linux Shell in C](https://github.com/vivi9814/my_shell/wiki/My-Own-Linux-Shell-in-C)
+
 ### 쉘이란?
 - [쉘의 기본 개념](https://github.com/vivi9814/my_shell/wiki/%EC%89%98%EC%9D%98-%EA%B8%B0%EB%B3%B8-%EA%B0%9C%EB%85%90)
 ### 진행 과정
