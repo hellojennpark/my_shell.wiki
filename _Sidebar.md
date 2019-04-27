@@ -7,5 +7,4 @@
 ### 진행 과정
 ### 구현한 쉘 기능
 - [exit](https://github.com/vivi9814/my_shell/wiki/exit)
-- [cd]
-(https://github.com/vivi9814/my_shell/wiki/cd)
+- [cd](https://github.com/vivi9814/my_shell/wiki/cd)
