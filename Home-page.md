@@ -9,8 +9,10 @@ week4에서 구현을 해야 했던 기능은 다음과 같다.
 3. 쪼개진 문자열을 비교한다.
 4. 현재 process의 자식 프로세스를 생성한다.
 
-따라서 이 쉘에서는 부모 프로세스가 실행 될 때 background flag가 활성화 되어있다면 자식 프로세스가 실행되고 종료되는 것을 알려주고, background process가 돌아갈 때 알려주는 기능이 존재한다.
+따라서 이 쉘에서는 부모 프로세스가 실행 될 때 background flag가 활성화 되어있다면 자식 프로세스가 실행되고 종료되는 것을 알려주고, background process가 돌아갈 때 알려주는 기능이 존재한다.([그림1] 참고)
 
+![쉘 실행 화면 예시 1](https://github.com/vivi9814/my_shell/blob/master/wiki_image/my_shell.png?raw=true)
+[그림1]
 
 
 
