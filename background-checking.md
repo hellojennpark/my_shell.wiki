@@ -14,7 +14,7 @@ background가 어떻게 사용되는지는 아래의 코드로 확인 할 수 �
 
 `			if(pid >0) {
 				if (!background) {
-					//background flag가 활성화되어 있다면, 자식 프로세스의 종료를 기다린다.
+					//background flag가 활성화되어 있다면, 자식 프로세스의 종료를 기다린다.\n
 					//background = 0이므로 !background = 1이고 flag 활성화 
 					printf("\n(waiting for child, not a background process)\n");
 					//waitpid는 첫번째 인자로 pid를 받고, 그 pid를 갖는 자식 프로세스의 종료를 기다린다. 
