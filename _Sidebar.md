@@ -16,4 +16,5 @@
 - [mycat(*별도)](https://github.com/vivi9814/my_shell/wiki/mycat(*%EB%B3%84%EB%8F%84))
 
 ### ETC
+- [pipe/redirection](https://github.com/vivi9814/my_shell/wiki/pipe-redirection)
 - [배운점](https://github.com/vivi9814/my_shell/wiki/%EB%B0%B0%EC%9A%B4%EC%A0%90)
