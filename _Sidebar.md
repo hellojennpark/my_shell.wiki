@@ -20,6 +20,7 @@
 
 - [myls(*별도)](https://github.com/vivi9814/my_shell/wiki/myls)
 - [mycat(*별도)](https://github.com/vivi9814/my_shell/wiki/mycat(*%EB%B3%84%EB%8F%84))
+- [my_pipe(**단순화)](https://github.com/vivi9814/my_shell/wiki/pipe)
 
 ### ETC
 - [pipe/redirection](https://github.com/vivi9814/my_shell/wiki/pipe-redirection)
