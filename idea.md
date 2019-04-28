@@ -8,7 +8,7 @@ exec계열의 함수를 사용해 명령어를 올바르게 실행한다.
 
 내가 쉘에서 자주 쓰는 기능에는
 
-[pwd](https://github.com/vivi9814/my_shell/wiki/mypwd), ls, [cd](https://github.com/vivi9814/my_shell/wiki/cd), tab 자동완성 기능, history 의 다섯가지가 있다.
+[pwd](https://github.com/vivi9814/my_shell/wiki/mypwd), [ls](https://github.com/vivi9814/my_shell/wiki/myls), [cd](https://github.com/vivi9814/my_shell/wiki/cd),[cat](https://github.com/vivi9814/my_shell/wiki/mycat(*%EB%B3%84%EB%8F%84)) 의 네가지가 있다.
 
-그래서 나는 이 다섯가지의 기능을 우선적으로 구현을 하고
+그래서 나는 이 네가지의 기능을 우선적으로 구현을 하고
 그외의 기능은 시간이 되는 한 구현을 하기로 결정했다.
